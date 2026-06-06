@@ -1,0 +1,6 @@
+@CoreApiWithInMemoryCache_HostAddress = http://localhost:5047
+
+GET {{CoreApiWithInMemoryCache_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
